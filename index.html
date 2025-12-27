@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Bitting Game</h1>
+    <h2>Avalible Coins : <span id="coins"></span></h2>
+    <h2>User Bid Amount : <span id="user-bid-amount"></span></h2>
+    <h2>Tour Bid : <span id="show-user-bid"></span></h2>
+    <h2>Computer Bid : <span id="show-computer-bid"></span></h2>
+
+    <div>
+        <label for="bid-field">
+            Bid No : 
+            <input type="number" placeholder="Enter bid no from 1 to 6" id="bid-field">
+        </label>
+        <br>
+        <label for="amount">
+            Amount : 
+            <input type="number" placeholder="Enter bid amount from 1 to 100" id="amount">
+        </label>
+        <br>
+        <button onclick="playGame()">Play Game</button>
+        <br>
+        <br>
+        <h3 id="status"></h3>
+    </div>
+
+<script src="./app.js"></script>
+</body>
+</html>
